@@ -1,0 +1,73 @@
+{
+  "Networking": [
+    {
+      "question": "A user is assigned an IP of 169.254.0.11. What is the most likely cause?",
+      "options": ["A) DHCP failure", "B) DNS mismatch", "C) Static IP conflict", "D) Firewall block"],
+      "answer": "A",
+      "hint": "This is an APIPA address.",
+      "explanation": "When a Windows client cannot reach a DHCP server, it assigns itself an Automatic Private IP Address (APIPA) in the 169.254.x.x range."
+    },
+    {
+      "question": "Which port must be open for a secure remote desktop connection using RDP?",
+      "options": ["A) 22", "B) 443", "C) 3389", "D) 80"],
+      "answer": "C",
+      "hint": "It is a 4-digit port number starting with 3.",
+      "explanation": "Remote Desktop Protocol (RDP) uses port 3389 by default. Port 22 is SSH and 443 is HTTPS."
+    }
+  ],
+  "Hardware Troubleshooting": [
+    {
+      "question": "A desktop emits one long beep followed by two short beeps during POST. Likely cause?",
+      "options": ["A) RAM error", "B) CPU failure", "C) Video card issue", "D) BIOS battery failure"],
+      "answer": "C",
+      "hint": "Check the components related to display output.",
+      "explanation": "While beep codes vary by BIOS manufacturer, one long and two short beeps traditionally indicate a video adapter problem."
+    },
+    {
+      "question": "A laser printer produces 'ghost images' on every page. Which component is at fault?",
+      "options": ["A) Pickup rollers", "B) Fuser assembly", "C) Imaging drum", "D) Transfer roller"],
+      "answer": "C",
+      "hint": "This component is responsible for holding the electrostatic image.",
+      "explanation": "Ghosting occurs when the imaging drum is not fully discharged or cleaned of residual toner from the previous revolution."
+    }
+  ],
+  "Mobile Devices": [
+    {
+      "question": "A smartphone screen is bulging away from the frame. What is the FIRST step?",
+      "options": ["A) Glue the screen", "B) Replace digitizer", "C) Replace the battery", "D) Update the OS"],
+      "answer": "C",
+      "hint": "Bulging is usually caused by internal pressure from a chemical reaction.",
+      "explanation": "A bulging screen is a classic sign of a swollen Lithium-ion battery, which is a significant fire hazard and must be replaced immediately."
+    }
+  ],
+  "Networking": [
+    {"question": "A user reports they can access local printers but not the internet. IP is 169.254.10.50. What is the cause?", "options": ["A) DHCP Server Failure", "B) DNS Cache Poisoning", "C) Bad Ethernet Cable", "D) Firewall Block"], "answer": "A", "hint": "Look at the APIPA address.", "explanation": "The 169.254.x.x address indicates the client could not reach a DHCP server."},
+    {"question": "Which port must be open for a secure web server (HTTPS)?", "options": ["A) 80", "B) 443", "C) 21", "D) 22"], "answer": "B", "hint": "Secure traffic usually uses 443.", "explanation": "Port 443 is used for SSL/TLS encrypted web traffic."},
+    {"question": "A technician needs to punch down a cable for 1000BaseT. Which tool is required?", "options": ["A) Crimper", "B) Punchdown Tool", "C) Multimeter", "D) Loopback Plug"], "answer": "B", "hint": "Used for patch panels and keystones.", "explanation": "A punchdown tool connects wires to wiring blocks or patch panels."},
+    {"question": "Which protocol is used to send email from a client to a server?", "options": ["A) POP3", "B) IMAP", "C) SMTP", "D) SNMP"], "answer": "C", "hint": "Simple Mail Transfer Protocol.", "explanation": "SMTP is for outgoing mail; POP3/IMAP are for receiving."}
+  ],
+  "Hardware": [
+    {"question": "A computer boots but immediately shuts down. A loud grinding noise is heard. What is the first check?", "options": ["A) RAM Seating", "B) CPU Fan", "C) CMOS Battery", "D) GPU Drivers"], "answer": "B", "hint": "Grinding suggests a moving part is failing.", "explanation": "A failing CPU fan causes overheating, leading to immediate thermal shutdown."},
+    {"question": "A user wants to upgrade to 32GB RAM. They have a 32-bit OS. Will this work?", "options": ["A) Yes", "B) No, 32-bit only supports 4GB", "C) Yes, if they use DDR5", "D) Only if they use a SSD"], "answer": "B", "hint": "Architectural limits of 32-bit.", "explanation": "32-bit operating systems are limited to roughly 4GB of addressable memory."},
+    {"question": "Which RAID level provides striping with parity using at least 3 drives?", "options": ["A) RAID 0", "B) RAID 1", "C) RAID 5", "D) RAID 10"], "answer": "C", "hint": "High performance with data redundancy.", "explanation": "RAID 5 requires 3 disks and uses parity to allow for 1 disk failure."},
+    {"question": "A projector displays a very dim image. What is the most likely cause?", "options": ["A) Resolution mismatch", "B) Failing bulb", "C) Loose VGA cable", "D) Wrong input source"], "answer": "B", "hint": "Projection lamps lose brightness over time.", "explanation": "Dimming is a classic symptom of a projector bulb nearing the end of its life."}
+  ],
+  "Troubleshooting": [
+    {"question": "A laptop screen is very dark, but an image can be seen with a flashlight. What failed?", "options": ["A) LCD Panel", "B) Video Card", "C) Inverter", "D) OS Brightness setting"], "answer": "C", "hint": "The inverter powers the backlight.", "explanation": "If the image exists but is dark, the backlight or inverter has failed."},
+    {"question": "A PC shows 'No Boot Device Found' after a power outage. What happened?", "options": ["A) RAM failure", "B) HDD/SSD failure or corrupted MBR", "C) CPU overheating", "D) Monitor cable unplugged"], "answer": "B", "hint": "The computer can't find its storage.", "explanation": "Sudden power loss can corrupt the Master Boot Record or damage the drive's controller."},
+    {"question": "A smartphone battery drains rapidly and the device is hot. What is the first step?", "options": ["A) Replace battery", "B) Factory reset", "C) Check for background apps", "D) Enable Airplane mode"], "answer": "C", "hint": "CPU-heavy apps drain power and cause heat.", "explanation": "Check app power usage to identify runaway processes before trying hardware fixes."},
+    {"question": "A laser printer outputs ghosted images from previous pages. What is the cause?", "options": ["A) Fuser assembly", ") Drum failure", "C) Low toner", "D) Dirty transfer roller"], "answer": "B", "hint": "The image isn't being cleared properly.", "explanation": "A failing imaging drum doesn't discharge properly, causing old images to repeat."}
+  ],
+  "Mobile & Laptops": [
+    {"question": "Which laptop component is often found in the bezel of the display?", "options": ["A) Wi-Fi Antenna", "B) GPU", "C) Battery", "D) Hard Drive"], "answer": "A", "hint": "Needs high positioning for best signal.", "explanation": "Wi-Fi antennas are placed in the screen bezel to maximize signal reception."},
+    {"question": "An Android user wants to pay at a store by tapping their phone. What is needed?", "options": ["A) Bluetooth", "B) NFC", "C) Infrared", "D) RFID"], "answer": "B", "hint": "Near Field Communication.", "explanation": "NFC allows for short-range contactless communication for payments."},
+    {"question": "Which connector type is reversible and used on most modern Android devices?", "options": ["A) Micro-USB", "B) Lightning", "C) USB-C", "D) Mini-USB"], "answer": "C", "hint": "The newest standard.", "explanation": "USB-C is a reversible 24-pin connector standard."},
+    {"question": "A laptop keyboard has several keys that won't respond. What is the most cost-effective fix?", "options": ["A) Replace the motherboard", "B) Replace the keyboard assembly", "C) Use an external keyboard", "D) Reinstall Windows"], "answer": "B", "hint": "Laptop keyboards are modular.", "explanation": "Replacing the keyboard assembly is a common and relatively inexpensive repair."}
+  ],
+  "Virtualization": [
+    {"question": "A technician is setting up a VM and needs the guest to appear as a physical node on the network. Which mode?", "options": ["A) NAT", "B) Bridged", "C) Host-only", "D) Internal"], "answer": "B", "hint": "Creates a bridge to the physical NIC.", "explanation": "Bridged networking allows the VM to get its own IP from the physical DHCP server."},
+    {"question": "Which component is most critical for a host running multiple VMs simultaneously?", "options": ["A) High-end GPU", "B) Maximum RAM", "C) Mechanical HDD", "D) Sound card"], "answer": "B", "hint": "Each VM needs its own reserved memory.", "explanation": "RAM is the most frequently exhausted resource in virtualization environments."},
+    {"question": "What is the software layer that manages and runs virtual machines?", "options": ["A) BIOS", "B) Hypervisor", "C) Kernel", "D) Bootloader"], "answer": "B", "hint": "Type 1 or Type 2.", "explanation": "A hypervisor (like Hyper-V or ESXi) manages the hardware for virtual machines."},
+    {"question": "A user wants to run a legacy Windows XP app on Windows 11. What is the safest way?", "options": ["A) Dual-boot", "B) Virtual Machine", "C) Compatibility Mode", "D) Cloud storage"], "answer": "B", "hint": "Isolates the old OS.", "explanation": "A VM allows the legacy OS to run safely in an isolated environment."}
+  ]
+}
