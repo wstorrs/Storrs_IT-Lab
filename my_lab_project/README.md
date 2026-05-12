@@ -1,9 +1,41 @@
-# William Storrs
-# May 11, 2026
-# Final Project for Intro to Python & Hardware and Software Courses
+# CompTIA A+ Core 1 Troubleshooting Lab
+Developed by: William R. Storrs
 
+Final Projects for CSC 117 - Intro to Programming - Python U2 & CSC 271 - Hardware & Operating Systems U1
 
-AI Disclosure
+# Project Overview
+This project is a web-based simulation tool designed to help students prepare for the CompTIA A+ Core 1 (220-1101) exam. It focuses on Domain 2.0 (Networking) and Domain 5.0 (Hardware and Network Troubleshooting).
+
+The lab dynamically selects 10 random scenarios from a 20-question JSON database, providing a unique practice experience every time the lab is refreshed.
+
+# Key Features
+Dynamic Scenario Selection: Uses Python's random library to pull diverse hardware and networking challenges.
+
+Real-Time Grading: JavaScript-based evaluation allows for instant feedback without reloading the page.
+
+Educational Feedback: Every question includes a "Technician Note" (explanation) to reinforce CompTIA concepts.
+
+Mobile-Responsive Design: Built with Bootstrap for a clean, professional look on any device.
+
+# Technical Stack
+Backend: Python 3 with the Flask Web Framework.
+
+Frontend: HTML5, CSS3 (Bootstrap 5), and Vanilla JavaScript.
+
+Data: JSON for structured scenario storage.
+
+Environment: Developed and tested within GitHub Codespaces.
+
+# How to Run
+Clone the repository.
+
+Install dependencies: pip install -r requirements.txt
+
+Run the application: python3 my_lab_project/app.py
+
+Access the lab via localhost:5000.
+
+# AI Disclosure
 This project was developed with the assistance of Gemini (Google AI).
 
 How AI was utilized:
