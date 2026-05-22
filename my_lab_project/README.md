@@ -27,13 +27,15 @@ Data: JSON for structured scenario storage.
 Environment: Developed and tested within GitHub Codespaces.
 
 # How to Run
-Clone the repository.
+1. Clone the repository: Open your terminal or command prompt and run the following command to clone the project. 
 
-Install dependencies: pip install -r requirements.txt
+2. Move into the newly created project folder. 
 
-Run the application: python3 my_lab_project/app.py
+3. Install dependencies: pip install -r requirements.txt
 
-Access the lab via localhost:5000.
+4. Run the application: python3 my_lab_project/app.py
+
+5. Access the lab via localhost:5000.
 
 # AI Disclosure
 This project was developed with the assistance of Gemini (Google AI).
